@@ -1,5 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:itask/consts/app_consts.dart';
+import 'package:itask/di/injector.dart';
+import 'package:itask/pages/auth/login/login_page.dart';
+import 'package:itask/pages/home/dashboard_page.dart';
+import 'package:itask/services/preferences_service.dart';
+import 'package:itask/utils/app_navigation.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
@@ -15,7 +20,12 @@ class _SplashPageState extends State<SplashPage> {
       Future.delayed(
         const Duration(milliseconds: 500),
         () {
-          
+          final preference = sl<PreferencesService>();
+          if(preference.getBool(kIsLogin, false)!){
+            AppNavigation.push(context, const DashboardPage());
+          }else{
+            AppNavigation.push(context, const LoginPage());
+          }
         },
       );
     });
