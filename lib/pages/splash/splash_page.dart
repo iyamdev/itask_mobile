@@ -21,10 +21,18 @@ class _SplashPageState extends State<SplashPage> {
         const Duration(milliseconds: 500),
         () {
           final preference = sl<PreferencesService>();
-          if(preference.getBool(kIsLogin, false)!){
-            AppNavigation.push(context, const DashboardPage());
-          }else{
-            AppNavigation.push(context, const LoginPage());
+          if (preference.getBool(kIsLogin, false)!) {
+            AppNavigation.push(
+              context,
+              const DashboardPage(),
+              isReplacement: true,
+            );
+          } else {
+            AppNavigation.push(
+              context,
+              const LoginPage(),
+              isReplacement: true,
+            );
           }
         },
       );
