@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:itask/consts/app_consts.dart';
 import 'package:itask/di/injector.dart';
 import 'package:itask/pages/auth/login/bloc/login_bloc.dart';
+import 'package:itask/pages/home/profile/bloc/profile_bloc.dart';
 import 'package:itask/pages/splash/splash_page.dart';
 
 class MyApp extends StatelessWidget {
@@ -13,6 +14,7 @@ class MyApp extends StatelessWidget {
     return MultiBlocProvider(
       providers: [
         BlocProvider<LoginBloc>(create: (context) => sl<LoginBloc>()),
+        BlocProvider<ProfileBloc>(create: (context) => sl<ProfileBloc>()),
       ],
       child: MaterialApp(
         title: AppConsts.appName,

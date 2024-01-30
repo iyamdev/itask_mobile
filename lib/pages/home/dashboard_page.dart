@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:itask/pages/home/home/home_page.dart';
+import 'package:itask/pages/home/profile/profile_page.dart';
 
 class DashboardPage extends StatefulWidget {
   const DashboardPage({super.key});
@@ -8,18 +10,32 @@ class DashboardPage extends StatefulWidget {
 }
 
 class _DashboardPageState extends State<DashboardPage> {
+  int _selectedIndex = 0;
+  final _widgets = [
+    const HomePage(),
+    const ProfilePage(),
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('DashboardPage'),
-        centerTitle: true,
-      ),
-      body: const Center(
-        child: Text(
-          'DashboardPage is working',
-          style: TextStyle(fontSize: 20),
-        ),
+      body: _widgets[_selectedIndex],
+      bottomNavigationBar: BottomNavigationBar(
+        currentIndex: _selectedIndex,
+        type: BottomNavigationBarType.fixed,
+        onTap: (value) => setState(() {
+          _selectedIndex = value;
+        }),
+        items: const [
+          BottomNavigationBarItem(
+            icon: Icon(Icons.task_alt_sharp),
+            label: 'Tugas',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.person),
+            label: 'Profile',
+          ),
+        ],
       ),
     );
   }

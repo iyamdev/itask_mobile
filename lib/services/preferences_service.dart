@@ -13,6 +13,8 @@ class PreferencesService {
 
   bool contains(String key) => preferences.containsKey(key);
 
+  Future<bool> remove(String key) async => await preferences.remove(key);
+
   Future<bool> setString(String key, String value) async =>
       await preferences.setString(key, value);
 
