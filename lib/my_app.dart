@@ -4,6 +4,7 @@ import 'package:itask/consts/app_consts.dart';
 import 'package:itask/di/injector.dart';
 import 'package:itask/pages/auth/login/bloc/login_bloc.dart';
 import 'package:itask/pages/home/home/bloc/task_bloc.dart';
+import 'package:itask/pages/home/home/bloc/update_task_bloc.dart';
 import 'package:itask/pages/home/profile/bloc/profile_bloc.dart';
 import 'package:itask/pages/splash/splash_page.dart';
 
@@ -17,6 +18,7 @@ class MyApp extends StatelessWidget {
         BlocProvider<LoginBloc>(create: (context) => sl<LoginBloc>()),
         BlocProvider<ProfileBloc>(create: (context) => sl<ProfileBloc>()),
         BlocProvider<TaskBloc>(create: (context) => sl<TaskBloc>()),
+        BlocProvider<UpdateTaskBloc>(create: (context) => sl<UpdateTaskBloc>()),
       ],
       child: MaterialApp(
         title: AppConsts.appName,

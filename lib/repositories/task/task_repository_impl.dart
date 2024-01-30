@@ -50,12 +50,14 @@ class TaskRepositoryImpl implements TaskRepository {
     required File image,
   }) async {
     try {
-      Response response =
-          await _apiService.dio.post('/v1/tasks/$taskId', data: {
-        'status': status,
-        'note': note,
-        'image': await MultipartFile.fromFile(image.path),
-      });
+      Response response = await _apiService.dio.post(
+        '/v1/tasks/$taskId',
+        data: FormData.fromMap({
+          'status': status,
+          'note': note,
+          'image': await MultipartFile.fromFile(image.path),
+        }),
+      );
       if (response.statusCode == HttpStatus.ok) {
         final r = DynamicResponse.fromJson(response.data);
         return right(r);

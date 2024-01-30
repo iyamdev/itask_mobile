@@ -7,7 +7,7 @@ part 'dynamic_response.g.dart';
 class DynamicResponse with _$DynamicResponse {
   const factory DynamicResponse({
     required bool success,
-    required String message,
+    required String? message,
     dynamic result,
   }) = _DynamicResponse;
 

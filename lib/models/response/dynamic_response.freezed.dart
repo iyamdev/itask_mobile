@@ -21,7 +21,7 @@ DynamicResponse _$DynamicResponseFromJson(Map<String, dynamic> json) {
 /// @nodoc
 mixin _$DynamicResponse {
   bool get success => throw _privateConstructorUsedError;
-  String get message => throw _privateConstructorUsedError;
+  String? get message => throw _privateConstructorUsedError;
   dynamic get result => throw _privateConstructorUsedError;
 
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
@@ -36,7 +36,7 @@ abstract class $DynamicResponseCopyWith<$Res> {
           DynamicResponse value, $Res Function(DynamicResponse) then) =
       _$DynamicResponseCopyWithImpl<$Res, DynamicResponse>;
   @useResult
-  $Res call({bool success, String message, dynamic result});
+  $Res call({bool success, String? message, dynamic result});
 }
 
 /// @nodoc
@@ -53,7 +53,7 @@ class _$DynamicResponseCopyWithImpl<$Res, $Val extends DynamicResponse>
   @override
   $Res call({
     Object? success = null,
-    Object? message = null,
+    Object? message = freezed,
     Object? result = freezed,
   }) {
     return _then(_value.copyWith(
@@ -61,10 +61,10 @@ class _$DynamicResponseCopyWithImpl<$Res, $Val extends DynamicResponse>
           ? _value.success
           : success // ignore: cast_nullable_to_non_nullable
               as bool,
-      message: null == message
+      message: freezed == message
           ? _value.message
           : message // ignore: cast_nullable_to_non_nullable
-              as String,
+              as String?,
       result: freezed == result
           ? _value.result
           : result // ignore: cast_nullable_to_non_nullable
@@ -81,7 +81,7 @@ abstract class _$$DynamicResponseImplCopyWith<$Res>
       __$$DynamicResponseImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call({bool success, String message, dynamic result});
+  $Res call({bool success, String? message, dynamic result});
 }
 
 /// @nodoc
@@ -96,7 +96,7 @@ class __$$DynamicResponseImplCopyWithImpl<$Res>
   @override
   $Res call({
     Object? success = null,
-    Object? message = null,
+    Object? message = freezed,
     Object? result = freezed,
   }) {
     return _then(_$DynamicResponseImpl(
@@ -104,10 +104,10 @@ class __$$DynamicResponseImplCopyWithImpl<$Res>
           ? _value.success
           : success // ignore: cast_nullable_to_non_nullable
               as bool,
-      message: null == message
+      message: freezed == message
           ? _value.message
           : message // ignore: cast_nullable_to_non_nullable
-              as String,
+              as String?,
       result: freezed == result
           ? _value.result
           : result // ignore: cast_nullable_to_non_nullable
@@ -128,7 +128,7 @@ class _$DynamicResponseImpl implements _DynamicResponse {
   @override
   final bool success;
   @override
-  final String message;
+  final String? message;
   @override
   final dynamic result;
 
@@ -170,7 +170,7 @@ class _$DynamicResponseImpl implements _DynamicResponse {
 abstract class _DynamicResponse implements DynamicResponse {
   const factory _DynamicResponse(
       {required final bool success,
-      required final String message,
+      required final String? message,
       final dynamic result}) = _$DynamicResponseImpl;
 
   factory _DynamicResponse.fromJson(Map<String, dynamic> json) =
@@ -179,7 +179,7 @@ abstract class _DynamicResponse implements DynamicResponse {
   @override
   bool get success;
   @override
-  String get message;
+  String? get message;
   @override
   dynamic get result;
   @override

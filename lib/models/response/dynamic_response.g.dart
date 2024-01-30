@@ -10,7 +10,7 @@ _$DynamicResponseImpl _$$DynamicResponseImplFromJson(
         Map<String, dynamic> json) =>
     _$DynamicResponseImpl(
       success: json['success'] as bool,
-      message: json['message'] as String,
+      message: json['message'] as String?,
       result: json['result'],
     );
 
