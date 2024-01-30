@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 
-class DasboardPage extends StatefulWidget {
-  const DasboardPage({super.key});
+class DashboardPage extends StatefulWidget {
+  const DashboardPage({super.key});
 
   @override
-  State<DasboardPage> createState() => _DasboardPageState();
+  State<DashboardPage> createState() => _DashboardPageState();
 }
 
-class _DasboardPageState extends State<DasboardPage> {
+class _DashboardPageState extends State<DashboardPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('DasboardPage'),
+        title: const Text('DashboardPage'),
         centerTitle: true,
       ),
       body: const Center(
         child: Text(
-          'DasboardPage is working',
+          'DashboardPage is working',
           style: TextStyle(fontSize: 20),
         ),
       ),
