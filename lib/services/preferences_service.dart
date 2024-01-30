@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 const String kToken = 'token';
 const String kIsLogin = 'isLogin';
+const String kUser = 'user';
 
 @injectable
 class PreferencesService {

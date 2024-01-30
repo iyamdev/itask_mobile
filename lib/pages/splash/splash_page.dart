@@ -18,7 +18,7 @@ class _SplashPageState extends State<SplashPage> {
   void initState() {
     Future.microtask(() {
       Future.delayed(
-        const Duration(milliseconds: 500),
+        const Duration(milliseconds: 700),
         () {
           final preference = sl<PreferencesService>();
           if (preference.getBool(kIsLogin, false)!) {
@@ -43,6 +43,7 @@ class _SplashPageState extends State<SplashPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.blue.shade100,
       body: Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -58,7 +59,7 @@ class _SplashPageState extends State<SplashPage> {
                 fontWeight: FontWeight.bold,
                 fontSize: 36,
               ),
-            )
+            ),
           ],
         ),
       ),

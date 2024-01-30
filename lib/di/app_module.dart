@@ -21,7 +21,7 @@ abstract class AppModule {
   @Named('dio')
   @lazySingleton
   Dio dio(
-    @Named('base_url') String url,
+    @Named('api_url') String url,
     PreferencesService preferences,
   ) {
     return Dio(BaseOptions(
