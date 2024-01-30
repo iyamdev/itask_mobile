@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:itask/pages/home/dashboard_page.dart';
+import 'package:itask/consts/app_consts.dart';
+import 'package:itask/pages/splash/splash_page.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -7,12 +8,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: AppConsts.appName,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
-      home: DashboardPage(),
+      home: const SplashPage(),
     );
   }
 }

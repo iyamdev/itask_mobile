@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:itask/consts/app_consts.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
@@ -9,16 +10,38 @@ class SplashPage extends StatefulWidget {
 
 class _SplashPageState extends State<SplashPage> {
   @override
+  void initState() {
+    Future.microtask(() {
+      Future.delayed(
+        const Duration(milliseconds: 500),
+        () {
+          
+        },
+      );
+    });
+    super.initState();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('SplashPage'),
-        centerTitle: true,
-      ),
-      body: const Center(
-        child: Text(
-          'SplashPage is working',
-          style: TextStyle(fontSize: 20),
+      body: Center(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Image.asset(
+              'assets/images/logo.png',
+              width: 200,
+            ),
+            const SizedBox(height: 8),
+            const Text(
+              AppConsts.appName,
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+                fontSize: 36,
+              ),
+            )
+          ],
         ),
       ),
     );
