@@ -6,8 +6,8 @@ part 'dynamic_response.g.dart';
 @freezed
 class DynamicResponse with _$DynamicResponse {
   const factory DynamicResponse({
-    @Default(0) int status,
-    @Default('') String message,
+    required bool success,
+    required String message,
     dynamic result,
   }) = _DynamicResponse;
 

@@ -20,7 +20,7 @@ DynamicResponse _$DynamicResponseFromJson(Map<String, dynamic> json) {
 
 /// @nodoc
 mixin _$DynamicResponse {
-  int get status => throw _privateConstructorUsedError;
+  bool get success => throw _privateConstructorUsedError;
   String get message => throw _privateConstructorUsedError;
   dynamic get result => throw _privateConstructorUsedError;
 
@@ -36,7 +36,7 @@ abstract class $DynamicResponseCopyWith<$Res> {
           DynamicResponse value, $Res Function(DynamicResponse) then) =
       _$DynamicResponseCopyWithImpl<$Res, DynamicResponse>;
   @useResult
-  $Res call({int status, String message, dynamic result});
+  $Res call({bool success, String message, dynamic result});
 }
 
 /// @nodoc
@@ -52,15 +52,15 @@ class _$DynamicResponseCopyWithImpl<$Res, $Val extends DynamicResponse>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? status = null,
+    Object? success = null,
     Object? message = null,
     Object? result = freezed,
   }) {
     return _then(_value.copyWith(
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as int,
+      success: null == success
+          ? _value.success
+          : success // ignore: cast_nullable_to_non_nullable
+              as bool,
       message: null == message
           ? _value.message
           : message // ignore: cast_nullable_to_non_nullable
@@ -81,7 +81,7 @@ abstract class _$$DynamicResponseImplCopyWith<$Res>
       __$$DynamicResponseImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call({int status, String message, dynamic result});
+  $Res call({bool success, String message, dynamic result});
 }
 
 /// @nodoc
@@ -95,15 +95,15 @@ class __$$DynamicResponseImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? status = null,
+    Object? success = null,
     Object? message = null,
     Object? result = freezed,
   }) {
     return _then(_$DynamicResponseImpl(
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as int,
+      success: null == success
+          ? _value.success
+          : success // ignore: cast_nullable_to_non_nullable
+              as bool,
       message: null == message
           ? _value.message
           : message // ignore: cast_nullable_to_non_nullable
@@ -120,23 +120,21 @@ class __$$DynamicResponseImplCopyWithImpl<$Res>
 @JsonSerializable()
 class _$DynamicResponseImpl implements _DynamicResponse {
   const _$DynamicResponseImpl(
-      {this.status = 0, this.message = '', this.result});
+      {required this.success, required this.message, this.result});
 
   factory _$DynamicResponseImpl.fromJson(Map<String, dynamic> json) =>
       _$$DynamicResponseImplFromJson(json);
 
   @override
-  @JsonKey()
-  final int status;
+  final bool success;
   @override
-  @JsonKey()
   final String message;
   @override
   final dynamic result;
 
   @override
   String toString() {
-    return 'DynamicResponse(status: $status, message: $message, result: $result)';
+    return 'DynamicResponse(success: $success, message: $message, result: $result)';
   }
 
   @override
@@ -144,14 +142,14 @@ class _$DynamicResponseImpl implements _DynamicResponse {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$DynamicResponseImpl &&
-            (identical(other.status, status) || other.status == status) &&
+            (identical(other.success, success) || other.success == success) &&
             (identical(other.message, message) || other.message == message) &&
             const DeepCollectionEquality().equals(other.result, result));
   }
 
   @JsonKey(ignore: true)
   @override
-  int get hashCode => Object.hash(runtimeType, status, message,
+  int get hashCode => Object.hash(runtimeType, success, message,
       const DeepCollectionEquality().hash(result));
 
   @JsonKey(ignore: true)
@@ -171,15 +169,15 @@ class _$DynamicResponseImpl implements _DynamicResponse {
 
 abstract class _DynamicResponse implements DynamicResponse {
   const factory _DynamicResponse(
-      {final int status,
-      final String message,
+      {required final bool success,
+      required final String message,
       final dynamic result}) = _$DynamicResponseImpl;
 
   factory _DynamicResponse.fromJson(Map<String, dynamic> json) =
       _$DynamicResponseImpl.fromJson;
 
   @override
-  int get status;
+  bool get success;
   @override
   String get message;
   @override
