@@ -43,6 +43,35 @@ class TaskRepositoryImpl implements TaskRepository {
   }
 
   @override
+  Future<Either<ErrorResponse, HistoryResponse>> histories(int page) async {
+    try {
+      Response response =
+          await _apiService.dio.get('/v1/histories', queryParameters: {
+        'page': page,
+      });
+      if (response.statusCode == HttpStatus.ok) {
+        final r = HistoryResponse.fromJson(response.data);
+        return right(r);
+      } else {
+        return left(ErrorResponse(
+          success: false,
+          message: response.data['message'],
+        ));
+      }
+    } on DioException catch (e) {
+      return left(ErrorResponse(
+        success: false,
+        message: e.response?.data['message'],
+      ));
+    } catch (e) {
+      return left(ErrorResponse(
+        success: false,
+        message: e.toString(),
+      ));
+    }
+  }
+
+  @override
   Future<Either<ErrorResponse, DynamicResponse>> updateTask({
     required int taskId,
     required String status,

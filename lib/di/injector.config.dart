@@ -11,9 +11,10 @@
 import 'package:dio/dio.dart' as _i6;
 import 'package:get_it/get_it.dart' as _i1;
 import 'package:injectable/injectable.dart' as _i2;
-import 'package:itask/di/app_module.dart' as _i15;
+import 'package:itask/di/app_module.dart' as _i16;
 import 'package:itask/pages/auth/login/bloc/login_bloc.dart' as _i10;
-import 'package:itask/pages/home/home/bloc/task_bloc.dart' as _i14;
+import 'package:itask/pages/home/history/bloc/history_bloc.dart' as _i14;
+import 'package:itask/pages/home/home/bloc/task_bloc.dart' as _i15;
 import 'package:itask/pages/home/home/bloc/update_task_bloc.dart' as _i13;
 import 'package:itask/pages/home/profile/bloc/profile_bloc.dart' as _i5;
 import 'package:itask/repositories/auth/auth_repository.dart' as _i8;
@@ -76,9 +77,11 @@ extension GetItInjectableX on _i1.GetIt {
         () => _i12.TaskRepositoryImpl(gh<_i7.ApiService>()));
     gh.factory<_i13.UpdateTaskBloc>(
         () => _i13.UpdateTaskBloc(gh<_i11.TaskRepository>()));
-    gh.factory<_i14.TaskBloc>(() => _i14.TaskBloc(gh<_i11.TaskRepository>()));
+    gh.factory<_i14.HistoryBloc>(
+        () => _i14.HistoryBloc(gh<_i11.TaskRepository>()));
+    gh.factory<_i15.TaskBloc>(() => _i15.TaskBloc(gh<_i11.TaskRepository>()));
     return this;
   }
 }
 
-class _$AppModule extends _i15.AppModule {}
+class _$AppModule extends _i16.AppModule {}

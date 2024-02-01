@@ -5,14 +5,9 @@
 // ignore_for_file: invalid_annotation_target
 
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'dart:convert';
 
 part 'task_response.freezed.dart';
 part 'task_response.g.dart';
-
-TaskResponse taskResponseFromJson(String str) => TaskResponse.fromJson(json.decode(str));
-
-String taskResponseToJson(TaskResponse data) => json.encode(data.toJson());
 
 @freezed
 class TaskResponse with _$TaskResponse {
@@ -26,6 +21,34 @@ class TaskResponse with _$TaskResponse {
     }) = _TaskResponse;
 
     factory TaskResponse.fromJson(Map<String, dynamic> json) => _$TaskResponseFromJson(json);
+}
+
+@freezed
+class HistoryResponse with _$HistoryResponse {
+    const factory HistoryResponse({
+        @JsonKey(name: "success")
+        required bool success,
+        @JsonKey(name: "message")
+        required String message,
+        @JsonKey(name: "data")
+        required HistoryData data,
+    }) = _HistoryResponse;
+
+    factory HistoryResponse.fromJson(Map<String, dynamic> json) => _$HistoryResponseFromJson(json);
+}
+
+@freezed
+class HistoryData with _$HistoryData {
+    const factory HistoryData({
+        @JsonKey(name: "current_page")
+        required int currentPage,
+        @JsonKey(name: "last_page")
+        required int lastPage,
+        @JsonKey(name: "data")
+        required List<TaskLog> data,
+    }) = _HistoryData;
+
+    factory HistoryData.fromJson(Map<String, dynamic> json) => _$HistoryDataFromJson(json);
 }
 
 @freezed

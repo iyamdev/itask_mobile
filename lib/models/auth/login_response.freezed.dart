@@ -401,13 +401,9 @@ mixin _$User {
   @JsonKey(name: "email")
   String get email => throw _privateConstructorUsedError;
   @JsonKey(name: "email_verified_at")
-  DateTime get emailVerifiedAt => throw _privateConstructorUsedError;
+  DateTime? get emailVerifiedAt => throw _privateConstructorUsedError;
   @JsonKey(name: "supervisor_id")
   String get supervisorId => throw _privateConstructorUsedError;
-  @JsonKey(name: "created_at")
-  DateTime get createdAt => throw _privateConstructorUsedError;
-  @JsonKey(name: "updated_at")
-  DateTime get updatedAt => throw _privateConstructorUsedError;
 
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
   @JsonKey(ignore: true)
@@ -423,10 +419,8 @@ abstract class $UserCopyWith<$Res> {
       {@JsonKey(name: "id") int id,
       @JsonKey(name: "name") String name,
       @JsonKey(name: "email") String email,
-      @JsonKey(name: "email_verified_at") DateTime emailVerifiedAt,
-      @JsonKey(name: "supervisor_id") String supervisorId,
-      @JsonKey(name: "created_at") DateTime createdAt,
-      @JsonKey(name: "updated_at") DateTime updatedAt});
+      @JsonKey(name: "email_verified_at") DateTime? emailVerifiedAt,
+      @JsonKey(name: "supervisor_id") String supervisorId});
 }
 
 /// @nodoc
@@ -445,10 +439,8 @@ class _$UserCopyWithImpl<$Res, $Val extends User>
     Object? id = null,
     Object? name = null,
     Object? email = null,
-    Object? emailVerifiedAt = null,
+    Object? emailVerifiedAt = freezed,
     Object? supervisorId = null,
-    Object? createdAt = null,
-    Object? updatedAt = null,
   }) {
     return _then(_value.copyWith(
       id: null == id
@@ -463,22 +455,14 @@ class _$UserCopyWithImpl<$Res, $Val extends User>
           ? _value.email
           : email // ignore: cast_nullable_to_non_nullable
               as String,
-      emailVerifiedAt: null == emailVerifiedAt
+      emailVerifiedAt: freezed == emailVerifiedAt
           ? _value.emailVerifiedAt
           : emailVerifiedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
+              as DateTime?,
       supervisorId: null == supervisorId
           ? _value.supervisorId
           : supervisorId // ignore: cast_nullable_to_non_nullable
               as String,
-      createdAt: null == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      updatedAt: null == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
     ) as $Val);
   }
 }
@@ -494,10 +478,8 @@ abstract class _$$UserImplCopyWith<$Res> implements $UserCopyWith<$Res> {
       {@JsonKey(name: "id") int id,
       @JsonKey(name: "name") String name,
       @JsonKey(name: "email") String email,
-      @JsonKey(name: "email_verified_at") DateTime emailVerifiedAt,
-      @JsonKey(name: "supervisor_id") String supervisorId,
-      @JsonKey(name: "created_at") DateTime createdAt,
-      @JsonKey(name: "updated_at") DateTime updatedAt});
+      @JsonKey(name: "email_verified_at") DateTime? emailVerifiedAt,
+      @JsonKey(name: "supervisor_id") String supervisorId});
 }
 
 /// @nodoc
@@ -513,10 +495,8 @@ class __$$UserImplCopyWithImpl<$Res>
     Object? id = null,
     Object? name = null,
     Object? email = null,
-    Object? emailVerifiedAt = null,
+    Object? emailVerifiedAt = freezed,
     Object? supervisorId = null,
-    Object? createdAt = null,
-    Object? updatedAt = null,
   }) {
     return _then(_$UserImpl(
       id: null == id
@@ -531,22 +511,14 @@ class __$$UserImplCopyWithImpl<$Res>
           ? _value.email
           : email // ignore: cast_nullable_to_non_nullable
               as String,
-      emailVerifiedAt: null == emailVerifiedAt
+      emailVerifiedAt: freezed == emailVerifiedAt
           ? _value.emailVerifiedAt
           : emailVerifiedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
+              as DateTime?,
       supervisorId: null == supervisorId
           ? _value.supervisorId
           : supervisorId // ignore: cast_nullable_to_non_nullable
               as String,
-      createdAt: null == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      updatedAt: null == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
     ));
   }
 }
@@ -559,9 +531,7 @@ class _$UserImpl implements _User {
       @JsonKey(name: "name") required this.name,
       @JsonKey(name: "email") required this.email,
       @JsonKey(name: "email_verified_at") required this.emailVerifiedAt,
-      @JsonKey(name: "supervisor_id") required this.supervisorId,
-      @JsonKey(name: "created_at") required this.createdAt,
-      @JsonKey(name: "updated_at") required this.updatedAt});
+      @JsonKey(name: "supervisor_id") required this.supervisorId});
 
   factory _$UserImpl.fromJson(Map<String, dynamic> json) =>
       _$$UserImplFromJson(json);
@@ -577,20 +547,14 @@ class _$UserImpl implements _User {
   final String email;
   @override
   @JsonKey(name: "email_verified_at")
-  final DateTime emailVerifiedAt;
+  final DateTime? emailVerifiedAt;
   @override
   @JsonKey(name: "supervisor_id")
   final String supervisorId;
-  @override
-  @JsonKey(name: "created_at")
-  final DateTime createdAt;
-  @override
-  @JsonKey(name: "updated_at")
-  final DateTime updatedAt;
 
   @override
   String toString() {
-    return 'User(id: $id, name: $name, email: $email, emailVerifiedAt: $emailVerifiedAt, supervisorId: $supervisorId, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'User(id: $id, name: $name, email: $email, emailVerifiedAt: $emailVerifiedAt, supervisorId: $supervisorId)';
   }
 
   @override
@@ -604,17 +568,13 @@ class _$UserImpl implements _User {
             (identical(other.emailVerifiedAt, emailVerifiedAt) ||
                 other.emailVerifiedAt == emailVerifiedAt) &&
             (identical(other.supervisorId, supervisorId) ||
-                other.supervisorId == supervisorId) &&
-            (identical(other.createdAt, createdAt) ||
-                other.createdAt == createdAt) &&
-            (identical(other.updatedAt, updatedAt) ||
-                other.updatedAt == updatedAt));
+                other.supervisorId == supervisorId));
   }
 
   @JsonKey(ignore: true)
   @override
-  int get hashCode => Object.hash(runtimeType, id, name, email, emailVerifiedAt,
-      supervisorId, createdAt, updatedAt);
+  int get hashCode =>
+      Object.hash(runtimeType, id, name, email, emailVerifiedAt, supervisorId);
 
   @JsonKey(ignore: true)
   @override
@@ -636,10 +596,8 @@ abstract class _User implements User {
           @JsonKey(name: "name") required final String name,
           @JsonKey(name: "email") required final String email,
           @JsonKey(name: "email_verified_at")
-          required final DateTime emailVerifiedAt,
-          @JsonKey(name: "supervisor_id") required final String supervisorId,
-          @JsonKey(name: "created_at") required final DateTime createdAt,
-          @JsonKey(name: "updated_at") required final DateTime updatedAt}) =
+          required final DateTime? emailVerifiedAt,
+          @JsonKey(name: "supervisor_id") required final String supervisorId}) =
       _$UserImpl;
 
   factory _User.fromJson(Map<String, dynamic> json) = _$UserImpl.fromJson;
@@ -655,16 +613,10 @@ abstract class _User implements User {
   String get email;
   @override
   @JsonKey(name: "email_verified_at")
-  DateTime get emailVerifiedAt;
+  DateTime? get emailVerifiedAt;
   @override
   @JsonKey(name: "supervisor_id")
   String get supervisorId;
-  @override
-  @JsonKey(name: "created_at")
-  DateTime get createdAt;
-  @override
-  @JsonKey(name: "updated_at")
-  DateTime get updatedAt;
   @override
   @JsonKey(ignore: true)
   _$$UserImplCopyWith<_$UserImpl> get copyWith =>

@@ -5,6 +5,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import 'package:itask/models/task/task_response.dart';
+import 'package:itask/pages/home/history/bloc/history_bloc.dart';
 import 'package:itask/pages/home/home/bloc/update_task_bloc.dart';
 import 'package:itask/utils/app_toast.dart';
 import 'package:itask/widgets/forms/form_button_widget.dart';
@@ -49,6 +50,7 @@ class _TaskDetailPageState extends State<TaskDetailPage> {
             setState(() => _isLoading = false);
             AppToast.snackBar(context, 'Berhasil menyelesaikan tugas');
             context.read<TaskBloc>().add(const TaskEvent.loadTask());
+            context.read<HistoryBloc>().add(const HistoryEvent.loadHistory(page: 1));
             Navigator.pop(context);
           } else if (state is FailedUpdateTask) {
             setState(() => _isLoading = false);

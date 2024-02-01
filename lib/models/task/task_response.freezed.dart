@@ -211,6 +211,409 @@ abstract class _TaskResponse implements TaskResponse {
       throw _privateConstructorUsedError;
 }
 
+HistoryResponse _$HistoryResponseFromJson(Map<String, dynamic> json) {
+  return _HistoryResponse.fromJson(json);
+}
+
+/// @nodoc
+mixin _$HistoryResponse {
+  @JsonKey(name: "success")
+  bool get success => throw _privateConstructorUsedError;
+  @JsonKey(name: "message")
+  String get message => throw _privateConstructorUsedError;
+  @JsonKey(name: "data")
+  HistoryData get data => throw _privateConstructorUsedError;
+
+  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  @JsonKey(ignore: true)
+  $HistoryResponseCopyWith<HistoryResponse> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class $HistoryResponseCopyWith<$Res> {
+  factory $HistoryResponseCopyWith(
+          HistoryResponse value, $Res Function(HistoryResponse) then) =
+      _$HistoryResponseCopyWithImpl<$Res, HistoryResponse>;
+  @useResult
+  $Res call(
+      {@JsonKey(name: "success") bool success,
+      @JsonKey(name: "message") String message,
+      @JsonKey(name: "data") HistoryData data});
+
+  $HistoryDataCopyWith<$Res> get data;
+}
+
+/// @nodoc
+class _$HistoryResponseCopyWithImpl<$Res, $Val extends HistoryResponse>
+    implements $HistoryResponseCopyWith<$Res> {
+  _$HistoryResponseCopyWithImpl(this._value, this._then);
+
+  // ignore: unused_field
+  final $Val _value;
+  // ignore: unused_field
+  final $Res Function($Val) _then;
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? success = null,
+    Object? message = null,
+    Object? data = null,
+  }) {
+    return _then(_value.copyWith(
+      success: null == success
+          ? _value.success
+          : success // ignore: cast_nullable_to_non_nullable
+              as bool,
+      message: null == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String,
+      data: null == data
+          ? _value.data
+          : data // ignore: cast_nullable_to_non_nullable
+              as HistoryData,
+    ) as $Val);
+  }
+
+  @override
+  @pragma('vm:prefer-inline')
+  $HistoryDataCopyWith<$Res> get data {
+    return $HistoryDataCopyWith<$Res>(_value.data, (value) {
+      return _then(_value.copyWith(data: value) as $Val);
+    });
+  }
+}
+
+/// @nodoc
+abstract class _$$HistoryResponseImplCopyWith<$Res>
+    implements $HistoryResponseCopyWith<$Res> {
+  factory _$$HistoryResponseImplCopyWith(_$HistoryResponseImpl value,
+          $Res Function(_$HistoryResponseImpl) then) =
+      __$$HistoryResponseImplCopyWithImpl<$Res>;
+  @override
+  @useResult
+  $Res call(
+      {@JsonKey(name: "success") bool success,
+      @JsonKey(name: "message") String message,
+      @JsonKey(name: "data") HistoryData data});
+
+  @override
+  $HistoryDataCopyWith<$Res> get data;
+}
+
+/// @nodoc
+class __$$HistoryResponseImplCopyWithImpl<$Res>
+    extends _$HistoryResponseCopyWithImpl<$Res, _$HistoryResponseImpl>
+    implements _$$HistoryResponseImplCopyWith<$Res> {
+  __$$HistoryResponseImplCopyWithImpl(
+      _$HistoryResponseImpl _value, $Res Function(_$HistoryResponseImpl) _then)
+      : super(_value, _then);
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? success = null,
+    Object? message = null,
+    Object? data = null,
+  }) {
+    return _then(_$HistoryResponseImpl(
+      success: null == success
+          ? _value.success
+          : success // ignore: cast_nullable_to_non_nullable
+              as bool,
+      message: null == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String,
+      data: null == data
+          ? _value.data
+          : data // ignore: cast_nullable_to_non_nullable
+              as HistoryData,
+    ));
+  }
+}
+
+/// @nodoc
+@JsonSerializable()
+class _$HistoryResponseImpl implements _HistoryResponse {
+  const _$HistoryResponseImpl(
+      {@JsonKey(name: "success") required this.success,
+      @JsonKey(name: "message") required this.message,
+      @JsonKey(name: "data") required this.data});
+
+  factory _$HistoryResponseImpl.fromJson(Map<String, dynamic> json) =>
+      _$$HistoryResponseImplFromJson(json);
+
+  @override
+  @JsonKey(name: "success")
+  final bool success;
+  @override
+  @JsonKey(name: "message")
+  final String message;
+  @override
+  @JsonKey(name: "data")
+  final HistoryData data;
+
+  @override
+  String toString() {
+    return 'HistoryResponse(success: $success, message: $message, data: $data)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$HistoryResponseImpl &&
+            (identical(other.success, success) || other.success == success) &&
+            (identical(other.message, message) || other.message == message) &&
+            (identical(other.data, data) || other.data == data));
+  }
+
+  @JsonKey(ignore: true)
+  @override
+  int get hashCode => Object.hash(runtimeType, success, message, data);
+
+  @JsonKey(ignore: true)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$HistoryResponseImplCopyWith<_$HistoryResponseImpl> get copyWith =>
+      __$$HistoryResponseImplCopyWithImpl<_$HistoryResponseImpl>(
+          this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$$HistoryResponseImplToJson(
+      this,
+    );
+  }
+}
+
+abstract class _HistoryResponse implements HistoryResponse {
+  const factory _HistoryResponse(
+          {@JsonKey(name: "success") required final bool success,
+          @JsonKey(name: "message") required final String message,
+          @JsonKey(name: "data") required final HistoryData data}) =
+      _$HistoryResponseImpl;
+
+  factory _HistoryResponse.fromJson(Map<String, dynamic> json) =
+      _$HistoryResponseImpl.fromJson;
+
+  @override
+  @JsonKey(name: "success")
+  bool get success;
+  @override
+  @JsonKey(name: "message")
+  String get message;
+  @override
+  @JsonKey(name: "data")
+  HistoryData get data;
+  @override
+  @JsonKey(ignore: true)
+  _$$HistoryResponseImplCopyWith<_$HistoryResponseImpl> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+HistoryData _$HistoryDataFromJson(Map<String, dynamic> json) {
+  return _HistoryData.fromJson(json);
+}
+
+/// @nodoc
+mixin _$HistoryData {
+  @JsonKey(name: "current_page")
+  int get currentPage => throw _privateConstructorUsedError;
+  @JsonKey(name: "last_page")
+  int get lastPage => throw _privateConstructorUsedError;
+  @JsonKey(name: "data")
+  List<TaskLog> get data => throw _privateConstructorUsedError;
+
+  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  @JsonKey(ignore: true)
+  $HistoryDataCopyWith<HistoryData> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class $HistoryDataCopyWith<$Res> {
+  factory $HistoryDataCopyWith(
+          HistoryData value, $Res Function(HistoryData) then) =
+      _$HistoryDataCopyWithImpl<$Res, HistoryData>;
+  @useResult
+  $Res call(
+      {@JsonKey(name: "current_page") int currentPage,
+      @JsonKey(name: "last_page") int lastPage,
+      @JsonKey(name: "data") List<TaskLog> data});
+}
+
+/// @nodoc
+class _$HistoryDataCopyWithImpl<$Res, $Val extends HistoryData>
+    implements $HistoryDataCopyWith<$Res> {
+  _$HistoryDataCopyWithImpl(this._value, this._then);
+
+  // ignore: unused_field
+  final $Val _value;
+  // ignore: unused_field
+  final $Res Function($Val) _then;
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? currentPage = null,
+    Object? lastPage = null,
+    Object? data = null,
+  }) {
+    return _then(_value.copyWith(
+      currentPage: null == currentPage
+          ? _value.currentPage
+          : currentPage // ignore: cast_nullable_to_non_nullable
+              as int,
+      lastPage: null == lastPage
+          ? _value.lastPage
+          : lastPage // ignore: cast_nullable_to_non_nullable
+              as int,
+      data: null == data
+          ? _value.data
+          : data // ignore: cast_nullable_to_non_nullable
+              as List<TaskLog>,
+    ) as $Val);
+  }
+}
+
+/// @nodoc
+abstract class _$$HistoryDataImplCopyWith<$Res>
+    implements $HistoryDataCopyWith<$Res> {
+  factory _$$HistoryDataImplCopyWith(
+          _$HistoryDataImpl value, $Res Function(_$HistoryDataImpl) then) =
+      __$$HistoryDataImplCopyWithImpl<$Res>;
+  @override
+  @useResult
+  $Res call(
+      {@JsonKey(name: "current_page") int currentPage,
+      @JsonKey(name: "last_page") int lastPage,
+      @JsonKey(name: "data") List<TaskLog> data});
+}
+
+/// @nodoc
+class __$$HistoryDataImplCopyWithImpl<$Res>
+    extends _$HistoryDataCopyWithImpl<$Res, _$HistoryDataImpl>
+    implements _$$HistoryDataImplCopyWith<$Res> {
+  __$$HistoryDataImplCopyWithImpl(
+      _$HistoryDataImpl _value, $Res Function(_$HistoryDataImpl) _then)
+      : super(_value, _then);
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? currentPage = null,
+    Object? lastPage = null,
+    Object? data = null,
+  }) {
+    return _then(_$HistoryDataImpl(
+      currentPage: null == currentPage
+          ? _value.currentPage
+          : currentPage // ignore: cast_nullable_to_non_nullable
+              as int,
+      lastPage: null == lastPage
+          ? _value.lastPage
+          : lastPage // ignore: cast_nullable_to_non_nullable
+              as int,
+      data: null == data
+          ? _value._data
+          : data // ignore: cast_nullable_to_non_nullable
+              as List<TaskLog>,
+    ));
+  }
+}
+
+/// @nodoc
+@JsonSerializable()
+class _$HistoryDataImpl implements _HistoryData {
+  const _$HistoryDataImpl(
+      {@JsonKey(name: "current_page") required this.currentPage,
+      @JsonKey(name: "last_page") required this.lastPage,
+      @JsonKey(name: "data") required final List<TaskLog> data})
+      : _data = data;
+
+  factory _$HistoryDataImpl.fromJson(Map<String, dynamic> json) =>
+      _$$HistoryDataImplFromJson(json);
+
+  @override
+  @JsonKey(name: "current_page")
+  final int currentPage;
+  @override
+  @JsonKey(name: "last_page")
+  final int lastPage;
+  final List<TaskLog> _data;
+  @override
+  @JsonKey(name: "data")
+  List<TaskLog> get data {
+    if (_data is EqualUnmodifiableListView) return _data;
+    // ignore: implicit_dynamic_type
+    return EqualUnmodifiableListView(_data);
+  }
+
+  @override
+  String toString() {
+    return 'HistoryData(currentPage: $currentPage, lastPage: $lastPage, data: $data)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$HistoryDataImpl &&
+            (identical(other.currentPage, currentPage) ||
+                other.currentPage == currentPage) &&
+            (identical(other.lastPage, lastPage) ||
+                other.lastPage == lastPage) &&
+            const DeepCollectionEquality().equals(other._data, _data));
+  }
+
+  @JsonKey(ignore: true)
+  @override
+  int get hashCode => Object.hash(runtimeType, currentPage, lastPage,
+      const DeepCollectionEquality().hash(_data));
+
+  @JsonKey(ignore: true)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$HistoryDataImplCopyWith<_$HistoryDataImpl> get copyWith =>
+      __$$HistoryDataImplCopyWithImpl<_$HistoryDataImpl>(this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$$HistoryDataImplToJson(
+      this,
+    );
+  }
+}
+
+abstract class _HistoryData implements HistoryData {
+  const factory _HistoryData(
+          {@JsonKey(name: "current_page") required final int currentPage,
+          @JsonKey(name: "last_page") required final int lastPage,
+          @JsonKey(name: "data") required final List<TaskLog> data}) =
+      _$HistoryDataImpl;
+
+  factory _HistoryData.fromJson(Map<String, dynamic> json) =
+      _$HistoryDataImpl.fromJson;
+
+  @override
+  @JsonKey(name: "current_page")
+  int get currentPage;
+  @override
+  @JsonKey(name: "last_page")
+  int get lastPage;
+  @override
+  @JsonKey(name: "data")
+  List<TaskLog> get data;
+  @override
+  @JsonKey(ignore: true)
+  _$$HistoryDataImplCopyWith<_$HistoryDataImpl> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
 TaskLog _$TaskLogFromJson(Map<String, dynamic> json) {
   return _TaskLog.fromJson(json);
 }

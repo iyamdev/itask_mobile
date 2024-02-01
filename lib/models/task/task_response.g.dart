@@ -22,6 +22,38 @@ Map<String, dynamic> _$$TaskResponseImplToJson(_$TaskResponseImpl instance) =>
       'data': instance.data,
     };
 
+_$HistoryResponseImpl _$$HistoryResponseImplFromJson(
+        Map<String, dynamic> json) =>
+    _$HistoryResponseImpl(
+      success: json['success'] as bool,
+      message: json['message'] as String,
+      data: HistoryData.fromJson(json['data'] as Map<String, dynamic>),
+    );
+
+Map<String, dynamic> _$$HistoryResponseImplToJson(
+        _$HistoryResponseImpl instance) =>
+    <String, dynamic>{
+      'success': instance.success,
+      'message': instance.message,
+      'data': instance.data,
+    };
+
+_$HistoryDataImpl _$$HistoryDataImplFromJson(Map<String, dynamic> json) =>
+    _$HistoryDataImpl(
+      currentPage: json['current_page'] as int,
+      lastPage: json['last_page'] as int,
+      data: (json['data'] as List<dynamic>)
+          .map((e) => TaskLog.fromJson(e as Map<String, dynamic>))
+          .toList(),
+    );
+
+Map<String, dynamic> _$$HistoryDataImplToJson(_$HistoryDataImpl instance) =>
+    <String, dynamic>{
+      'current_page': instance.currentPage,
+      'last_page': instance.lastPage,
+      'data': instance.data,
+    };
+
 _$TaskLogImpl _$$TaskLogImplFromJson(Map<String, dynamic> json) =>
     _$TaskLogImpl(
       id: json['id'] as int,

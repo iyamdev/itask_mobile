@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:itask/pages/home/history/history_page.dart';
 import 'package:itask/pages/home/home/home_page.dart';
 import 'package:itask/pages/home/profile/profile_page.dart';
 
@@ -13,13 +14,17 @@ class _DashboardPageState extends State<DashboardPage> {
   int _selectedIndex = 0;
   final _widgets = [
     const HomePage(),
+    const HistoryPage(),
     const ProfilePage(),
   ];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: _widgets[_selectedIndex],
+      body: IndexedStack(
+        index: _selectedIndex,
+        children: _widgets,
+      ),
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: _selectedIndex,
         type: BottomNavigationBarType.fixed,
@@ -30,6 +35,10 @@ class _DashboardPageState extends State<DashboardPage> {
           BottomNavigationBarItem(
             icon: Icon(Icons.task_alt_sharp),
             label: 'Tugas',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.task_outlined),
+            label: 'History',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.person),
