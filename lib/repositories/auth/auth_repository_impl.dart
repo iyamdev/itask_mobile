@@ -41,10 +41,17 @@ class AuthRepositoryImpl implements AuthRepository {
         ));
       }
     } on DioException catch (e) {
-      return left(ErrorResponse(
-        success: false,
-        message: e.response?.data['message'],
-      ));
+      try {
+        return left(ErrorResponse(
+          success: false,
+          message: e.response?.data['message'],
+        ));
+      } catch (e) {
+        return left(const ErrorResponse(
+          success: false,
+          message: 'Gagal Login',
+        ));
+      }
     } catch (e) {
       return left(ErrorResponse(
         success: false,

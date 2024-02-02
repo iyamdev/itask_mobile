@@ -30,10 +30,17 @@ class TaskRepositoryImpl implements TaskRepository {
         ));
       }
     } on DioException catch (e) {
-      return left(ErrorResponse(
-        success: false,
-        message: e.response?.data['message'],
-      ));
+      try {
+        return left(ErrorResponse(
+          success: false,
+          message: e.response?.data['message'],
+        ));
+      } catch (e) {
+        return left(const ErrorResponse(
+          success: false,
+          message: 'Gagal Mengambil Data',
+        ));
+      }
     } catch (e) {
       return left(ErrorResponse(
         success: false,
@@ -59,10 +66,17 @@ class TaskRepositoryImpl implements TaskRepository {
         ));
       }
     } on DioException catch (e) {
-      return left(ErrorResponse(
-        success: false,
-        message: e.response?.data['message'],
-      ));
+      try {
+        return left(ErrorResponse(
+          success: false,
+          message: e.response?.data['message'],
+        ));
+      } catch (e) {
+        return left(const ErrorResponse(
+          success: false,
+          message: 'Gagal Mengambil Data',
+        ));
+      }
     } catch (e) {
       return left(ErrorResponse(
         success: false,
@@ -97,10 +111,17 @@ class TaskRepositoryImpl implements TaskRepository {
         ));
       }
     } on DioException catch (e) {
-      return left(ErrorResponse(
-        success: false,
-        message: e.response?.data['message'],
-      ));
+      try {
+        return left(ErrorResponse(
+          success: false,
+          message: e.response?.data['message'],
+        ));
+      } catch (e) {
+        return left(const ErrorResponse(
+          success: false,
+          message: 'Gagal Update Tugas',
+        ));
+      }
     } catch (e) {
       return left(ErrorResponse(
         success: false,

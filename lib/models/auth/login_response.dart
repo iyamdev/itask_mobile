@@ -49,10 +49,6 @@ class User with _$User {
         required String name,
         @JsonKey(name: "email")
         required String email,
-        @JsonKey(name: "email_verified_at")
-        required DateTime? emailVerifiedAt,
-        @JsonKey(name: "supervisor_id")
-        required String supervisorId,
     }) = _User;
 
     factory User.fromJson(Map<String, dynamic> json) => _$UserFromJson(json);
