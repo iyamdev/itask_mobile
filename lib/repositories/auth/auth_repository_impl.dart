@@ -5,6 +5,7 @@ import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
 import 'package:itask/models/auth/login_response.dart';
+import 'package:itask/models/response/dynamic_response.dart';
 import 'package:itask/models/response/error_response.dart';
 import 'package:itask/services/api_service.dart';
 import 'package:itask/services/preferences_service.dart';
@@ -56,6 +57,43 @@ class AuthRepositoryImpl implements AuthRepository {
       return left(ErrorResponse(
         success: false,
         message: e.toString(),
+      ));
+    }
+  }
+
+  @override
+  Future<Either<ErrorResponse, DynamicResponse>> forgotPassword(
+      Map<String, String> params) async {
+    try {
+      Response response = await _apiService.dio.post(
+        '/v1/auth/forgot-password',
+        data: params,
+      );
+      if (response.statusCode == HttpStatus.ok) {
+        final r = DynamicResponse.fromJson(response.data);
+        return right(r);
+      } else {
+        return left(ErrorResponse(
+          success: false,
+          message: response.data['message'],
+        ));
+      }
+    } on DioException catch (e) {
+      try {
+        return left(ErrorResponse(
+          success: false,
+          message: e.response?.data['message'],
+        ));
+      } catch (e) {
+        return left(const ErrorResponse(
+          success: false,
+          message: 'Gagal Mengirim Lupa Password',
+        ));
+      }
+    } catch (e) {
+      return left(const ErrorResponse(
+        success: false,
+        message: 'Gagal Mengirim Lupa Password',
       ));
     }
   }

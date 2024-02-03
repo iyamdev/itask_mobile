@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:itask/consts/app_consts.dart';
+import 'package:itask/pages/auth/forgot_password/forgot_password_page.dart';
 import 'package:itask/pages/auth/login/bloc/login_bloc.dart';
 import 'package:itask/pages/home/dashboard_page.dart';
 import 'package:itask/utils/app_navigation.dart';
@@ -140,7 +141,15 @@ class _LoginPageState extends State<LoginPage> {
                           ),
                           textInputAction: TextInputAction.done,
                         ),
-                        const SizedBox(height: 8),
+                        Align(
+                          alignment: Alignment.centerRight,
+                          child: TextButton(
+                            onPressed: () {
+                              AppNavigation.push(context, const ForgotPasswordPage());
+                            },
+                            child: const Text('Lupa Password'),
+                          ),
+                        ),
                         SizedBox(
                           width: double.maxFinite,
                           child: FormButtonWidget(
