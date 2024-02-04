@@ -1,4 +1,4 @@
-package com.example.itask
+package id.web.tugasku
 
 import io.flutter.embedding.android.FlutterActivity
 
