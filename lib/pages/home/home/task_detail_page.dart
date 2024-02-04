@@ -90,7 +90,7 @@ class _TaskDetailPageState extends State<TaskDetailPage> {
                 TextFormWidget(
                   label: 'Is Repeat',
                   controller: TextEditingController(
-                      text: widget.task.task.isRepeat == '1' ? 'Ya' : 'Tidak'),
+                      text: widget.task.task.isRepeat == 1 ? 'Ya' : 'Tidak'),
                   enabled: false,
                 ),
                 TextFormWidget(

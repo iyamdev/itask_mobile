@@ -633,7 +633,7 @@ mixin _$TaskLog {
   @JsonKey(name: "status")
   String get status => throw _privateConstructorUsedError;
   @JsonKey(name: "task_id")
-  String get taskId => throw _privateConstructorUsedError;
+  int get taskId => throw _privateConstructorUsedError;
   @JsonKey(name: "created_at")
   DateTime get createdAt => throw _privateConstructorUsedError;
   @JsonKey(name: "updated_at")
@@ -658,7 +658,7 @@ abstract class $TaskLogCopyWith<$Res> {
       @JsonKey(name: "note") String? note,
       @JsonKey(name: "photo_url") String? photoUrl,
       @JsonKey(name: "status") String status,
-      @JsonKey(name: "task_id") String taskId,
+      @JsonKey(name: "task_id") int taskId,
       @JsonKey(name: "created_at") DateTime createdAt,
       @JsonKey(name: "updated_at") DateTime updatedAt,
       @JsonKey(name: "task") Task task});
@@ -718,7 +718,7 @@ class _$TaskLogCopyWithImpl<$Res, $Val extends TaskLog>
       taskId: null == taskId
           ? _value.taskId
           : taskId // ignore: cast_nullable_to_non_nullable
-              as String,
+              as int,
       createdAt: null == createdAt
           ? _value.createdAt
           : createdAt // ignore: cast_nullable_to_non_nullable
@@ -757,7 +757,7 @@ abstract class _$$TaskLogImplCopyWith<$Res> implements $TaskLogCopyWith<$Res> {
       @JsonKey(name: "note") String? note,
       @JsonKey(name: "photo_url") String? photoUrl,
       @JsonKey(name: "status") String status,
-      @JsonKey(name: "task_id") String taskId,
+      @JsonKey(name: "task_id") int taskId,
       @JsonKey(name: "created_at") DateTime createdAt,
       @JsonKey(name: "updated_at") DateTime updatedAt,
       @JsonKey(name: "task") Task task});
@@ -816,7 +816,7 @@ class __$$TaskLogImplCopyWithImpl<$Res>
       taskId: null == taskId
           ? _value.taskId
           : taskId // ignore: cast_nullable_to_non_nullable
-              as String,
+              as int,
       createdAt: null == createdAt
           ? _value.createdAt
           : createdAt // ignore: cast_nullable_to_non_nullable
@@ -871,7 +871,7 @@ class _$TaskLogImpl implements _TaskLog {
   final String status;
   @override
   @JsonKey(name: "task_id")
-  final String taskId;
+  final int taskId;
   @override
   @JsonKey(name: "created_at")
   final DateTime createdAt;
@@ -934,7 +934,7 @@ abstract class _TaskLog implements TaskLog {
       @JsonKey(name: "note") required final String? note,
       @JsonKey(name: "photo_url") required final String? photoUrl,
       @JsonKey(name: "status") required final String status,
-      @JsonKey(name: "task_id") required final String taskId,
+      @JsonKey(name: "task_id") required final int taskId,
       @JsonKey(name: "created_at") required final DateTime createdAt,
       @JsonKey(name: "updated_at") required final DateTime updatedAt,
       @JsonKey(name: "task") required final Task task}) = _$TaskLogImpl;
@@ -961,7 +961,7 @@ abstract class _TaskLog implements TaskLog {
   String get status;
   @override
   @JsonKey(name: "task_id")
-  String get taskId;
+  int get taskId;
   @override
   @JsonKey(name: "created_at")
   DateTime get createdAt;
@@ -994,19 +994,11 @@ mixin _$Task {
   @JsonKey(name: "end_date")
   DateTime get endDate => throw _privateConstructorUsedError;
   @JsonKey(name: "is_repeat")
-  String get isRepeat => throw _privateConstructorUsedError;
+  int get isRepeat => throw _privateConstructorUsedError;
   @JsonKey(name: "repeat_days")
   List<String> get repeatDays => throw _privateConstructorUsedError;
   @JsonKey(name: "status")
   String get status => throw _privateConstructorUsedError;
-  @JsonKey(name: "supervisor_id")
-  String get supervisorId => throw _privateConstructorUsedError;
-  @JsonKey(name: "worker_id")
-  String get workerId => throw _privateConstructorUsedError;
-  @JsonKey(name: "created_at")
-  DateTime get createdAt => throw _privateConstructorUsedError;
-  @JsonKey(name: "updated_at")
-  DateTime get updatedAt => throw _privateConstructorUsedError;
 
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
   @JsonKey(ignore: true)
@@ -1024,13 +1016,9 @@ abstract class $TaskCopyWith<$Res> {
       @JsonKey(name: "description") String? description,
       @JsonKey(name: "start_date") DateTime startDate,
       @JsonKey(name: "end_date") DateTime endDate,
-      @JsonKey(name: "is_repeat") String isRepeat,
+      @JsonKey(name: "is_repeat") int isRepeat,
       @JsonKey(name: "repeat_days") List<String> repeatDays,
-      @JsonKey(name: "status") String status,
-      @JsonKey(name: "supervisor_id") String supervisorId,
-      @JsonKey(name: "worker_id") String workerId,
-      @JsonKey(name: "created_at") DateTime createdAt,
-      @JsonKey(name: "updated_at") DateTime updatedAt});
+      @JsonKey(name: "status") String status});
 }
 
 /// @nodoc
@@ -1054,10 +1042,6 @@ class _$TaskCopyWithImpl<$Res, $Val extends Task>
     Object? isRepeat = null,
     Object? repeatDays = null,
     Object? status = null,
-    Object? supervisorId = null,
-    Object? workerId = null,
-    Object? createdAt = null,
-    Object? updatedAt = null,
   }) {
     return _then(_value.copyWith(
       id: null == id
@@ -1083,7 +1067,7 @@ class _$TaskCopyWithImpl<$Res, $Val extends Task>
       isRepeat: null == isRepeat
           ? _value.isRepeat
           : isRepeat // ignore: cast_nullable_to_non_nullable
-              as String,
+              as int,
       repeatDays: null == repeatDays
           ? _value.repeatDays
           : repeatDays // ignore: cast_nullable_to_non_nullable
@@ -1092,22 +1076,6 @@ class _$TaskCopyWithImpl<$Res, $Val extends Task>
           ? _value.status
           : status // ignore: cast_nullable_to_non_nullable
               as String,
-      supervisorId: null == supervisorId
-          ? _value.supervisorId
-          : supervisorId // ignore: cast_nullable_to_non_nullable
-              as String,
-      workerId: null == workerId
-          ? _value.workerId
-          : workerId // ignore: cast_nullable_to_non_nullable
-              as String,
-      createdAt: null == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      updatedAt: null == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
     ) as $Val);
   }
 }
@@ -1125,13 +1093,9 @@ abstract class _$$TaskImplCopyWith<$Res> implements $TaskCopyWith<$Res> {
       @JsonKey(name: "description") String? description,
       @JsonKey(name: "start_date") DateTime startDate,
       @JsonKey(name: "end_date") DateTime endDate,
-      @JsonKey(name: "is_repeat") String isRepeat,
+      @JsonKey(name: "is_repeat") int isRepeat,
       @JsonKey(name: "repeat_days") List<String> repeatDays,
-      @JsonKey(name: "status") String status,
-      @JsonKey(name: "supervisor_id") String supervisorId,
-      @JsonKey(name: "worker_id") String workerId,
-      @JsonKey(name: "created_at") DateTime createdAt,
-      @JsonKey(name: "updated_at") DateTime updatedAt});
+      @JsonKey(name: "status") String status});
 }
 
 /// @nodoc
@@ -1152,10 +1116,6 @@ class __$$TaskImplCopyWithImpl<$Res>
     Object? isRepeat = null,
     Object? repeatDays = null,
     Object? status = null,
-    Object? supervisorId = null,
-    Object? workerId = null,
-    Object? createdAt = null,
-    Object? updatedAt = null,
   }) {
     return _then(_$TaskImpl(
       id: null == id
@@ -1181,7 +1141,7 @@ class __$$TaskImplCopyWithImpl<$Res>
       isRepeat: null == isRepeat
           ? _value.isRepeat
           : isRepeat // ignore: cast_nullable_to_non_nullable
-              as String,
+              as int,
       repeatDays: null == repeatDays
           ? _value._repeatDays
           : repeatDays // ignore: cast_nullable_to_non_nullable
@@ -1190,22 +1150,6 @@ class __$$TaskImplCopyWithImpl<$Res>
           ? _value.status
           : status // ignore: cast_nullable_to_non_nullable
               as String,
-      supervisorId: null == supervisorId
-          ? _value.supervisorId
-          : supervisorId // ignore: cast_nullable_to_non_nullable
-              as String,
-      workerId: null == workerId
-          ? _value.workerId
-          : workerId // ignore: cast_nullable_to_non_nullable
-              as String,
-      createdAt: null == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      updatedAt: null == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
     ));
   }
 }
@@ -1221,11 +1165,7 @@ class _$TaskImpl implements _Task {
       @JsonKey(name: "end_date") required this.endDate,
       @JsonKey(name: "is_repeat") required this.isRepeat,
       @JsonKey(name: "repeat_days") required final List<String> repeatDays,
-      @JsonKey(name: "status") required this.status,
-      @JsonKey(name: "supervisor_id") required this.supervisorId,
-      @JsonKey(name: "worker_id") required this.workerId,
-      @JsonKey(name: "created_at") required this.createdAt,
-      @JsonKey(name: "updated_at") required this.updatedAt})
+      @JsonKey(name: "status") required this.status})
       : _repeatDays = repeatDays;
 
   factory _$TaskImpl.fromJson(Map<String, dynamic> json) =>
@@ -1248,7 +1188,7 @@ class _$TaskImpl implements _Task {
   final DateTime endDate;
   @override
   @JsonKey(name: "is_repeat")
-  final String isRepeat;
+  final int isRepeat;
   final List<String> _repeatDays;
   @override
   @JsonKey(name: "repeat_days")
@@ -1261,22 +1201,10 @@ class _$TaskImpl implements _Task {
   @override
   @JsonKey(name: "status")
   final String status;
-  @override
-  @JsonKey(name: "supervisor_id")
-  final String supervisorId;
-  @override
-  @JsonKey(name: "worker_id")
-  final String workerId;
-  @override
-  @JsonKey(name: "created_at")
-  final DateTime createdAt;
-  @override
-  @JsonKey(name: "updated_at")
-  final DateTime updatedAt;
 
   @override
   String toString() {
-    return 'Task(id: $id, name: $name, description: $description, startDate: $startDate, endDate: $endDate, isRepeat: $isRepeat, repeatDays: $repeatDays, status: $status, supervisorId: $supervisorId, workerId: $workerId, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'Task(id: $id, name: $name, description: $description, startDate: $startDate, endDate: $endDate, isRepeat: $isRepeat, repeatDays: $repeatDays, status: $status)';
   }
 
   @override
@@ -1295,15 +1223,7 @@ class _$TaskImpl implements _Task {
                 other.isRepeat == isRepeat) &&
             const DeepCollectionEquality()
                 .equals(other._repeatDays, _repeatDays) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.supervisorId, supervisorId) ||
-                other.supervisorId == supervisorId) &&
-            (identical(other.workerId, workerId) ||
-                other.workerId == workerId) &&
-            (identical(other.createdAt, createdAt) ||
-                other.createdAt == createdAt) &&
-            (identical(other.updatedAt, updatedAt) ||
-                other.updatedAt == updatedAt));
+            (identical(other.status, status) || other.status == status));
   }
 
   @JsonKey(ignore: true)
@@ -1317,11 +1237,7 @@ class _$TaskImpl implements _Task {
       endDate,
       isRepeat,
       const DeepCollectionEquality().hash(_repeatDays),
-      status,
-      supervisorId,
-      workerId,
-      createdAt,
-      updatedAt);
+      status);
 
   @JsonKey(ignore: true)
   @override
@@ -1339,19 +1255,14 @@ class _$TaskImpl implements _Task {
 
 abstract class _Task implements Task {
   const factory _Task(
-          {@JsonKey(name: "id") required final int id,
-          @JsonKey(name: "name") required final String name,
-          @JsonKey(name: "description") required final String? description,
-          @JsonKey(name: "start_date") required final DateTime startDate,
-          @JsonKey(name: "end_date") required final DateTime endDate,
-          @JsonKey(name: "is_repeat") required final String isRepeat,
-          @JsonKey(name: "repeat_days") required final List<String> repeatDays,
-          @JsonKey(name: "status") required final String status,
-          @JsonKey(name: "supervisor_id") required final String supervisorId,
-          @JsonKey(name: "worker_id") required final String workerId,
-          @JsonKey(name: "created_at") required final DateTime createdAt,
-          @JsonKey(name: "updated_at") required final DateTime updatedAt}) =
-      _$TaskImpl;
+      {@JsonKey(name: "id") required final int id,
+      @JsonKey(name: "name") required final String name,
+      @JsonKey(name: "description") required final String? description,
+      @JsonKey(name: "start_date") required final DateTime startDate,
+      @JsonKey(name: "end_date") required final DateTime endDate,
+      @JsonKey(name: "is_repeat") required final int isRepeat,
+      @JsonKey(name: "repeat_days") required final List<String> repeatDays,
+      @JsonKey(name: "status") required final String status}) = _$TaskImpl;
 
   factory _Task.fromJson(Map<String, dynamic> json) = _$TaskImpl.fromJson;
 
@@ -1372,25 +1283,13 @@ abstract class _Task implements Task {
   DateTime get endDate;
   @override
   @JsonKey(name: "is_repeat")
-  String get isRepeat;
+  int get isRepeat;
   @override
   @JsonKey(name: "repeat_days")
   List<String> get repeatDays;
   @override
   @JsonKey(name: "status")
   String get status;
-  @override
-  @JsonKey(name: "supervisor_id")
-  String get supervisorId;
-  @override
-  @JsonKey(name: "worker_id")
-  String get workerId;
-  @override
-  @JsonKey(name: "created_at")
-  DateTime get createdAt;
-  @override
-  @JsonKey(name: "updated_at")
-  DateTime get updatedAt;
   @override
   @JsonKey(ignore: true)
   _$$TaskImplCopyWith<_$TaskImpl> get copyWith =>

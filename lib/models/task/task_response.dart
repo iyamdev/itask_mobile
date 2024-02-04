@@ -67,7 +67,7 @@ class TaskLog with _$TaskLog {
         @JsonKey(name: "status")
         required String status,
         @JsonKey(name: "task_id")
-        required String taskId,
+        required int taskId,
         @JsonKey(name: "created_at")
         required DateTime createdAt,
         @JsonKey(name: "updated_at")
@@ -93,19 +93,11 @@ class Task with _$Task {
         @JsonKey(name: "end_date")
         required DateTime endDate,
         @JsonKey(name: "is_repeat")
-        required String isRepeat,
+        required int isRepeat,
         @JsonKey(name: "repeat_days")
         required List<String> repeatDays,
         @JsonKey(name: "status")
         required String status,
-        @JsonKey(name: "supervisor_id")
-        required String supervisorId,
-        @JsonKey(name: "worker_id")
-        required String workerId,
-        @JsonKey(name: "created_at")
-        required DateTime createdAt,
-        @JsonKey(name: "updated_at")
-        required DateTime updatedAt,
     }) = _Task;
 
     factory Task.fromJson(Map<String, dynamic> json) => _$TaskFromJson(json);

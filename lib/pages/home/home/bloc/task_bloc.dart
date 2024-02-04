@@ -13,6 +13,7 @@ class TaskBloc extends Bloc<TaskEvent, TaskState> {
   final TaskRepository _taskRepository;
   TaskBloc(this._taskRepository) : super(const InitialLoadTask()) {
     on<_LoadTask>((event, emit) async {
+      emit(const TaskState.initial());
       final response = await _taskRepository.tasks();
       response.fold((l) {
         emit(TaskState.failedLoad(message: l.message));

@@ -64,7 +64,7 @@ _$TaskLogImpl _$$TaskLogImplFromJson(Map<String, dynamic> json) =>
       note: json['note'] as String?,
       photoUrl: json['photo_url'] as String?,
       status: json['status'] as String,
-      taskId: json['task_id'] as String,
+      taskId: json['task_id'] as int,
       createdAt: DateTime.parse(json['created_at'] as String),
       updatedAt: DateTime.parse(json['updated_at'] as String),
       task: Task.fromJson(json['task'] as Map<String, dynamic>),
@@ -90,15 +90,11 @@ _$TaskImpl _$$TaskImplFromJson(Map<String, dynamic> json) => _$TaskImpl(
       description: json['description'] as String?,
       startDate: DateTime.parse(json['start_date'] as String),
       endDate: DateTime.parse(json['end_date'] as String),
-      isRepeat: json['is_repeat'] as String,
+      isRepeat: json['is_repeat'] as int,
       repeatDays: (json['repeat_days'] as List<dynamic>)
           .map((e) => e as String)
           .toList(),
       status: json['status'] as String,
-      supervisorId: json['supervisor_id'] as String,
-      workerId: json['worker_id'] as String,
-      createdAt: DateTime.parse(json['created_at'] as String),
-      updatedAt: DateTime.parse(json['updated_at'] as String),
     );
 
 Map<String, dynamic> _$$TaskImplToJson(_$TaskImpl instance) =>
@@ -111,8 +107,4 @@ Map<String, dynamic> _$$TaskImplToJson(_$TaskImpl instance) =>
       'is_repeat': instance.isRepeat,
       'repeat_days': instance.repeatDays,
       'status': instance.status,
-      'supervisor_id': instance.supervisorId,
-      'worker_id': instance.workerId,
-      'created_at': instance.createdAt.toIso8601String(),
-      'updated_at': instance.updatedAt.toIso8601String(),
     };
