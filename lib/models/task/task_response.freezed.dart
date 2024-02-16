@@ -632,8 +632,6 @@ mixin _$TaskLog {
   String? get photoUrl => throw _privateConstructorUsedError;
   @JsonKey(name: "status")
   String get status => throw _privateConstructorUsedError;
-  @JsonKey(name: "task_id")
-  int get taskId => throw _privateConstructorUsedError;
   @JsonKey(name: "created_at")
   DateTime get createdAt => throw _privateConstructorUsedError;
   @JsonKey(name: "updated_at")
@@ -658,7 +656,6 @@ abstract class $TaskLogCopyWith<$Res> {
       @JsonKey(name: "note") String? note,
       @JsonKey(name: "photo_url") String? photoUrl,
       @JsonKey(name: "status") String status,
-      @JsonKey(name: "task_id") int taskId,
       @JsonKey(name: "created_at") DateTime createdAt,
       @JsonKey(name: "updated_at") DateTime updatedAt,
       @JsonKey(name: "task") Task task});
@@ -685,7 +682,6 @@ class _$TaskLogCopyWithImpl<$Res, $Val extends TaskLog>
     Object? note = freezed,
     Object? photoUrl = freezed,
     Object? status = null,
-    Object? taskId = null,
     Object? createdAt = null,
     Object? updatedAt = null,
     Object? task = null,
@@ -715,10 +711,6 @@ class _$TaskLogCopyWithImpl<$Res, $Val extends TaskLog>
           ? _value.status
           : status // ignore: cast_nullable_to_non_nullable
               as String,
-      taskId: null == taskId
-          ? _value.taskId
-          : taskId // ignore: cast_nullable_to_non_nullable
-              as int,
       createdAt: null == createdAt
           ? _value.createdAt
           : createdAt // ignore: cast_nullable_to_non_nullable
@@ -757,7 +749,6 @@ abstract class _$$TaskLogImplCopyWith<$Res> implements $TaskLogCopyWith<$Res> {
       @JsonKey(name: "note") String? note,
       @JsonKey(name: "photo_url") String? photoUrl,
       @JsonKey(name: "status") String status,
-      @JsonKey(name: "task_id") int taskId,
       @JsonKey(name: "created_at") DateTime createdAt,
       @JsonKey(name: "updated_at") DateTime updatedAt,
       @JsonKey(name: "task") Task task});
@@ -783,7 +774,6 @@ class __$$TaskLogImplCopyWithImpl<$Res>
     Object? note = freezed,
     Object? photoUrl = freezed,
     Object? status = null,
-    Object? taskId = null,
     Object? createdAt = null,
     Object? updatedAt = null,
     Object? task = null,
@@ -813,10 +803,6 @@ class __$$TaskLogImplCopyWithImpl<$Res>
           ? _value.status
           : status // ignore: cast_nullable_to_non_nullable
               as String,
-      taskId: null == taskId
-          ? _value.taskId
-          : taskId // ignore: cast_nullable_to_non_nullable
-              as int,
       createdAt: null == createdAt
           ? _value.createdAt
           : createdAt // ignore: cast_nullable_to_non_nullable
@@ -843,7 +829,6 @@ class _$TaskLogImpl implements _TaskLog {
       @JsonKey(name: "note") required this.note,
       @JsonKey(name: "photo_url") required this.photoUrl,
       @JsonKey(name: "status") required this.status,
-      @JsonKey(name: "task_id") required this.taskId,
       @JsonKey(name: "created_at") required this.createdAt,
       @JsonKey(name: "updated_at") required this.updatedAt,
       @JsonKey(name: "task") required this.task});
@@ -870,9 +855,6 @@ class _$TaskLogImpl implements _TaskLog {
   @JsonKey(name: "status")
   final String status;
   @override
-  @JsonKey(name: "task_id")
-  final int taskId;
-  @override
   @JsonKey(name: "created_at")
   final DateTime createdAt;
   @override
@@ -884,7 +866,7 @@ class _$TaskLogImpl implements _TaskLog {
 
   @override
   String toString() {
-    return 'TaskLog(id: $id, date: $date, doDate: $doDate, note: $note, photoUrl: $photoUrl, status: $status, taskId: $taskId, createdAt: $createdAt, updatedAt: $updatedAt, task: $task)';
+    return 'TaskLog(id: $id, date: $date, doDate: $doDate, note: $note, photoUrl: $photoUrl, status: $status, createdAt: $createdAt, updatedAt: $updatedAt, task: $task)';
   }
 
   @override
@@ -899,7 +881,6 @@ class _$TaskLogImpl implements _TaskLog {
             (identical(other.photoUrl, photoUrl) ||
                 other.photoUrl == photoUrl) &&
             (identical(other.status, status) || other.status == status) &&
-            (identical(other.taskId, taskId) || other.taskId == taskId) &&
             (identical(other.createdAt, createdAt) ||
                 other.createdAt == createdAt) &&
             (identical(other.updatedAt, updatedAt) ||
@@ -910,7 +891,7 @@ class _$TaskLogImpl implements _TaskLog {
   @JsonKey(ignore: true)
   @override
   int get hashCode => Object.hash(runtimeType, id, date, doDate, note, photoUrl,
-      status, taskId, createdAt, updatedAt, task);
+      status, createdAt, updatedAt, task);
 
   @JsonKey(ignore: true)
   @override
@@ -934,7 +915,6 @@ abstract class _TaskLog implements TaskLog {
       @JsonKey(name: "note") required final String? note,
       @JsonKey(name: "photo_url") required final String? photoUrl,
       @JsonKey(name: "status") required final String status,
-      @JsonKey(name: "task_id") required final int taskId,
       @JsonKey(name: "created_at") required final DateTime createdAt,
       @JsonKey(name: "updated_at") required final DateTime updatedAt,
       @JsonKey(name: "task") required final Task task}) = _$TaskLogImpl;
@@ -959,9 +939,6 @@ abstract class _TaskLog implements TaskLog {
   @override
   @JsonKey(name: "status")
   String get status;
-  @override
-  @JsonKey(name: "task_id")
-  int get taskId;
   @override
   @JsonKey(name: "created_at")
   DateTime get createdAt;

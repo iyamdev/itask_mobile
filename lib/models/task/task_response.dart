@@ -66,8 +66,6 @@ class TaskLog with _$TaskLog {
         required String? photoUrl,
         @JsonKey(name: "status")
         required String status,
-        @JsonKey(name: "task_id")
-        required int taskId,
         @JsonKey(name: "created_at")
         required DateTime createdAt,
         @JsonKey(name: "updated_at")

@@ -14,6 +14,7 @@ class UpdateTaskBloc extends Bloc<UpdateTaskEvent, UpdateTaskState> {
   final TaskRepository _taskRepository;
   UpdateTaskBloc(this._taskRepository) : super(const InitialUpdateTask()) {
     on<_UpdateTask>((event, emit) async {
+      emit(const InitialUpdateTask());
       final response = await _taskRepository.updateTask(
         taskId: event.taskId,
         status: 'done',
