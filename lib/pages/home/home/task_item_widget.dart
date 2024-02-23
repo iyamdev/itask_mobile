@@ -32,7 +32,7 @@ class TaskItemWidget extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              DateFormat('dd MMM yyyy').format(task.date),
+              DateFormat('dd MMM yyyy').format(task.date.toLocal()),
               style: const TextStyle(
                 fontSize: 10,
                 fontWeight: FontWeight.w400,

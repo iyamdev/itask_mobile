@@ -67,7 +67,7 @@ class _TaskDetailPageState extends State<TaskDetailPage> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  DateFormat('dd MMM yyyy').format(widget.task.date),
+                  DateFormat('dd MMM yyyy').format(widget.task.date.toLocal()),
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w400,
