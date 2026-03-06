@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:itask/models/auth/login_response.dart';
-import 'package:itask/pages/auth/login/login_page.dart';
-import 'package:itask/pages/home/profile/bloc/profile_bloc.dart';
-import 'package:itask/utils/app_navigation.dart';
-import 'package:itask/widgets/forms/form_button_widget.dart';
-import 'package:itask/widgets/forms/text_form_widget.dart';
-import 'package:itask/widgets/spacer/form_spacer.dart';
+import 'package:tugasku/models/auth/login_response.dart';
+import 'package:tugasku/pages/auth/login/login_page.dart';
+import 'package:tugasku/pages/home/profile/bloc/profile_bloc.dart';
+import 'package:tugasku/utils/app_navigation.dart';
+import 'package:tugasku/widgets/forms/form_button_widget.dart';
+import 'package:tugasku/widgets/forms/text_form_widget.dart';
+import 'package:tugasku/widgets/spacer/form_spacer.dart';
 
 class ProfilePage extends StatefulWidget {
   const ProfilePage({super.key});

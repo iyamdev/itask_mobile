@@ -3,10 +3,10 @@ import 'dart:io';
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
-import 'package:itask/models/response/dynamic_response.dart';
-import 'package:itask/models/response/error_response.dart';
-import 'package:itask/models/task/task_response.dart';
-import 'package:itask/services/api_service.dart';
+import 'package:tugasku/models/response/dynamic_response.dart';
+import 'package:tugasku/models/response/error_response.dart';
+import 'package:tugasku/models/task/task_response.dart';
+import 'package:tugasku/services/api_service.dart';
 
 import 'task_repository.dart';
 

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:itask/consts/app_consts.dart';
-import 'package:itask/pages/auth/forgot_password/bloc/forgot_password_bloc.dart';
-import 'package:itask/utils/app_toast.dart';
-import 'package:itask/utils/app_validators.dart';
-import 'package:itask/widgets/forms/form_button_widget.dart';
-import 'package:itask/widgets/forms/text_form_widget.dart';
+import 'package:tugasku/consts/app_consts.dart';
+import 'package:tugasku/pages/auth/forgot_password/bloc/forgot_password_bloc.dart';
+import 'package:tugasku/utils/app_toast.dart';
+import 'package:tugasku/utils/app_validators.dart';
+import 'package:tugasku/widgets/forms/form_button_widget.dart';
+import 'package:tugasku/widgets/forms/text_form_widget.dart';
 
 class ForgotPasswordPage extends StatefulWidget {
   const ForgotPasswordPage({super.key});

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:itask/pages/home/history/history_page.dart';
-import 'package:itask/pages/home/home/home_page.dart';
-import 'package:itask/pages/home/profile/profile_page.dart';
+import 'package:tugasku/pages/home/history/history_page.dart';
+import 'package:tugasku/pages/home/home/home_page.dart';
+import 'package:tugasku/pages/home/profile/profile_page.dart';
 
 class DashboardPage extends StatefulWidget {
   const DashboardPage({super.key});

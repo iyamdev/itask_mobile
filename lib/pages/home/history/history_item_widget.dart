@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
-import 'package:itask/models/task/task_response.dart';
-import 'package:itask/utils/app_navigation.dart';
+import 'package:tugasku/models/task/task_response.dart';
+import 'package:tugasku/utils/app_navigation.dart';
 
 import 'task_detail_page.dart';
 

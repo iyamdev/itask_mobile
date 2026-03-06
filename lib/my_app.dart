@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:itask/consts/app_consts.dart';
-import 'package:itask/di/injector.dart';
-import 'package:itask/pages/auth/forgot_password/bloc/forgot_password_bloc.dart';
-import 'package:itask/pages/auth/login/bloc/login_bloc.dart';
-import 'package:itask/pages/home/history/bloc/history_bloc.dart';
-import 'package:itask/pages/home/home/bloc/task_bloc.dart';
-import 'package:itask/pages/home/home/bloc/update_task_bloc.dart';
-import 'package:itask/pages/home/profile/bloc/profile_bloc.dart';
-import 'package:itask/pages/splash/splash_page.dart';
+import 'package:tugasku/consts/app_consts.dart';
+import 'package:tugasku/di/injector.dart';
+import 'package:tugasku/pages/auth/forgot_password/bloc/forgot_password_bloc.dart';
+import 'package:tugasku/pages/auth/login/bloc/login_bloc.dart';
+import 'package:tugasku/pages/home/history/bloc/history_bloc.dart';
+import 'package:tugasku/pages/home/home/bloc/task_bloc.dart';
+import 'package:tugasku/pages/home/home/bloc/update_task_bloc.dart';
+import 'package:tugasku/pages/home/profile/bloc/profile_bloc.dart';
+import 'package:tugasku/pages/splash/splash_page.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -22,7 +22,8 @@ class MyApp extends StatelessWidget {
         BlocProvider<TaskBloc>(create: (context) => sl<TaskBloc>()),
         BlocProvider<UpdateTaskBloc>(create: (context) => sl<UpdateTaskBloc>()),
         BlocProvider<HistoryBloc>(create: (context) => sl<HistoryBloc>()),
-        BlocProvider<ForgotPasswordBloc>(create: (context) => sl<ForgotPasswordBloc>()),
+        BlocProvider<ForgotPasswordBloc>(
+            create: (context) => sl<ForgotPasswordBloc>()),
       ],
       child: MaterialApp(
         title: AppConsts.appName,

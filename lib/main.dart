@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:itask/di/injector.dart';
-import 'package:itask/my_app.dart';
+import 'package:tugasku/di/injector.dart';
+import 'package:tugasku/my_app.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

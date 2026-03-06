@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 
-import 'package:itask/repositories/auth/auth_repository.dart';
+import 'package:tugasku/repositories/auth/auth_repository.dart';
 
 part 'login_event.dart';
 part 'login_state.dart';

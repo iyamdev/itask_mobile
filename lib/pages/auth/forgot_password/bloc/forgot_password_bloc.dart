@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:injectable/injectable.dart';
-import 'package:itask/repositories/auth/auth_repository.dart';
+import 'package:tugasku/repositories/auth/auth_repository.dart';
 
 part 'forgot_password_event.dart';
 part 'forgot_password_state.dart';

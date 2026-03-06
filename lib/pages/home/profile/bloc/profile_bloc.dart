@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:injectable/injectable.dart';
-import 'package:itask/models/auth/login_response.dart';
-import 'package:itask/services/preferences_service.dart';
+import 'package:tugasku/models/auth/login_response.dart';
+import 'package:tugasku/services/preferences_service.dart';
 
 part 'profile_event.dart';
 part 'profile_state.dart';

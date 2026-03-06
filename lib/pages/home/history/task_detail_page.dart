@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:itask/consts/app_consts.dart';
-import 'package:itask/models/task/task_response.dart';
-import 'package:itask/widgets/forms/text_form_widget.dart';
-import 'package:itask/widgets/text/label_widget.dart';
+import 'package:tugasku/consts/app_consts.dart';
+import 'package:tugasku/models/task/task_response.dart';
+import 'package:tugasku/widgets/forms/text_form_widget.dart';
+import 'package:tugasku/widgets/text/label_widget.dart';
 
 class TaskDetailPage extends StatefulWidget {
   final TaskLog task;

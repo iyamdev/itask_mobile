@@ -1,8 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:injectable/injectable.dart';
-import 'package:itask/models/task/task_response.dart';
-import 'package:itask/repositories/task/task_repository.dart';
+import 'package:tugasku/models/task/task_response.dart';
+import 'package:tugasku/repositories/task/task_repository.dart';
 
 part 'task_event.dart';
 part 'task_state.dart';

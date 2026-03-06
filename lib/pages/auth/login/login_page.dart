@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:itask/consts/app_consts.dart';
-import 'package:itask/pages/auth/forgot_password/forgot_password_page.dart';
-import 'package:itask/pages/auth/login/bloc/login_bloc.dart';
-import 'package:itask/pages/home/dashboard_page.dart';
-import 'package:itask/utils/app_navigation.dart';
-import 'package:itask/utils/app_toast.dart';
-import 'package:itask/utils/app_validators.dart';
-import 'package:itask/widgets/forms/form_button_widget.dart';
-import 'package:itask/widgets/forms/text_form_widget.dart';
+import 'package:tugasku/consts/app_consts.dart';
+import 'package:tugasku/pages/auth/forgot_password/forgot_password_page.dart';
+import 'package:tugasku/pages/auth/login/bloc/login_bloc.dart';
+import 'package:tugasku/pages/home/dashboard_page.dart';
+import 'package:tugasku/utils/app_navigation.dart';
+import 'package:tugasku/utils/app_toast.dart';
+import 'package:tugasku/utils/app_validators.dart';
+import 'package:tugasku/widgets/forms/form_button_widget.dart';
+import 'package:tugasku/widgets/forms/text_form_widget.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -145,7 +145,8 @@ class _LoginPageState extends State<LoginPage> {
                           alignment: Alignment.centerRight,
                           child: TextButton(
                             onPressed: () {
-                              AppNavigation.push(context, const ForgotPasswordPage());
+                              AppNavigation.push(
+                                  context, const ForgotPasswordPage());
                             },
                             child: const Text('Lupa Password'),
                           ),

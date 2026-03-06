@@ -1,8 +1,8 @@
 import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
-import 'package:itask/consts/app_consts.dart';
-import 'package:itask/services/api_service.dart';
-import 'package:itask/services/preferences_service.dart';
+import 'package:tugasku/consts/app_consts.dart';
+import 'package:tugasku/services/api_service.dart';
+import 'package:tugasku/services/preferences_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 @module

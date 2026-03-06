@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:itask/consts/app_consts.dart';
-import 'package:itask/di/injector.dart';
-import 'package:itask/pages/auth/login/login_page.dart';
-import 'package:itask/pages/home/dashboard_page.dart';
-import 'package:itask/services/preferences_service.dart';
-import 'package:itask/utils/app_navigation.dart';
+import 'package:tugasku/consts/app_consts.dart';
+import 'package:tugasku/di/injector.dart';
+import 'package:tugasku/pages/auth/login/login_page.dart';
+import 'package:tugasku/pages/home/dashboard_page.dart';
+import 'package:tugasku/services/preferences_service.dart';
+import 'package:tugasku/utils/app_navigation.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
